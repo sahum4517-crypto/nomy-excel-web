@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fairchild C-123 Project Details</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background-color: #f4f4f9; color: #333; }
+        h1 { color: #2c3e50; text-align: center; }
+        .container { max-width: 900px; margin: 0 auto; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        .section { margin-bottom: 25px; border-bottom: 1px solid #eee; padding-bottom: 15px; }
+        .section:last-child { border-bottom: none; }
+        .title { font-size: 1.3em; font-weight: bold; color: #2980b9; margin-bottom: 5px; }
+        .content { font-size: 1em; line-height: 1.6; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Mini Maestro 12 Controls the Landing Gear of a Fairchild C-123 Provider (1:12 Scale)</h1>
+    
+    <div class="section">
+        <div class="title">Overview</div>
+        <div class="content">The Fairchild C-123 Provider project is a highly detailed 1:12 scale radio-controlled transport aircraft developed by Lars from Berlin. The aircraft uses a Pololu Mini Maestro 12 Servo Controller to automate landing gear movement, gear doors, and coordinated servo actions. The objective is to reproduce full-scale aircraft behavior with realistic operation and reliability.</div>
+    </div>
+
+    <div class="section">
+        <div class="title">Meet the Builder</div>
+        <div class="content">Lars has more than 50 years of experience building RC aircraft. His work combines traditional wooden construction, scale detailing, and custom mechanical assemblies with modern technologies such as Fusion 360, CNC machining, 3D printing, advanced radio systems, and programmable servo controllers.</div>
+    </div>
+
+    <div class="section">
+        <div class="title">Modern RC Aircraft Development Workflow</div>
+        <div class="content">The project follows a modern workflow: concept design, CAD modeling, mechanical validation, prototype manufacturing, structural assembly, electronics integration, testing, and final flight trials. This digital-first process helps identify design issues before physical construction begins.</div>
+    </div>
+
+    <div class="section">
+        <div class="title">Why Use the Pololu Mini Maestro 12?</div>
+        <div class="content">The Mini Maestro 12 can control up to 12 servos simultaneously. It supports programmable sequences, adjustable speed and acceleration, USB configuration, and scripting. These features make it ideal for landing gear systems, gear doors, cargo ramps, bomb bay doors, and other scale aircraft functions.</div>
+    </div>
+
+    <div class="section">
+        <div class="title">Learning Maestro Scripting</div>
+        <div class="content">Programming is often the most challenging aspect. Resources include Pololu documentation, sample scripts, community forums, experimentation, and testing. Timing control, servo positions, and sequence logic are important skills.</div>
+    </div>
+
+    <div class="section">
+        <div class="title">Testing and Validation Process</div>
+        <div class="content">Mechanical testing includes gear deployment, gear retraction, door operation, and linkage movement. Electrical testing checks servo current, controller function, signal reliability, and power stability. Functional testing validates complete automated sequences before flight.</div>
+    </div>
+
+    <div class="section">
+        <div class="title">Benefits of Using a Servo Controller</div>
+        <div class="content">Compared with direct receiver control, programmable controllers provide automated sequences, realistic operation, coordinated servo movement, repeatable timing, and advanced customization options.</div>
+    </div>
+
+    <div class="section">
+        <div class="title">Best Practices</div>
+        <div class="content">Design digitally, prototype critical systems, test individual mechanisms, integrate electronics gradually, validate every sequence, and conduct extensive ground testing. Avoid overloading servos, poor power systems, and inadequate testing.</div>
+    </div>
+
+    <div class="section">
+        <div class="title">Future Development and Conclusion</div>
+        <div class="content">The project demonstrates how traditional craftsmanship can be combined with CAD design, CNC manufacturing, 3D printing, advanced radio systems, and programmable servo control to create a sophisticated scale aircraft with realistic landing gear automation.</div>
+    </div>
+</div>
+
+</body>
+</html>
